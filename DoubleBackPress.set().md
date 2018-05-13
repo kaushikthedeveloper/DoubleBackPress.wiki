@@ -1,4 +1,4 @@
-**Setting the environment using `set...` methods for the DoubleBackPress object**
+## Setting the environment using `set...` methods for the DoubleBackPress object
 
 - <a name="setDoublePressDuration"></a>Set the duration within which the second back press needs to occur to be considered a Double Back Press.
 
