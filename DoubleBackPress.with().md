@@ -1,4 +1,4 @@
-**Setting the environment using `with...` methods for the DoubleBackPress constructor**
+## Setting the environment using `with...` methods for the DoubleBackPress constructor
 
 - <a name="withDoublePressDuration"></a>Set the duration within which the second back press needs to occur to be considered a Double Back Press.
 
