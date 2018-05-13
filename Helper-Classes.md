@@ -1,4 +1,4 @@
-## Standard displays after the action
+## Standard displays shown after an action (FirstBackPress / DoubleBackPress)
 
 - <a name="ToastDisplay"></a>`ToastDisplay` : standard Toast
 
